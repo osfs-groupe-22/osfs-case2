@@ -1,0 +1,5 @@
+Slice,Count,Total Area,Average Size,%Area,Mean
+VIAB_BEFORE.tif (green),68,152989,2249.838,19.841,255
+VIAB_BEFORE.tif (red),5,4501,900.200,0.584,255
+VIAB_AFTER.tif (green),27,42589,1577.370,5.523,255
+VIAB_AFTER.tif (red),30,41642,1388.067,5.401,255

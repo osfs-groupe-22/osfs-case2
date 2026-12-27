@@ -1,0 +1,47 @@
+-Partie B — Analyse de la viabilité
+
+1. Méthodologie
+
+L'analyse a été réalisée avec Fiji/ImageJ à partir des images `VIAB_BEFORE.tif` et `VIAB_AFTER.tif`. Les canaux vert et rouge ont été séparés pour distinguer respectivement les cellules vivantes et mortes.
+
+La segmentation a été effectuée avec l'outil Threshold, suivie du comptage automatique avec Analyze Particles.
+
+Paramètres principaux :
+- Taille minimale : 500 pixels²
+- Circularité : 0,00–1,00
+- Taille maximale : Infinity
+
+2. Résultats du comptage automatique
+
+| Condition | Cellules vivantes (Green) | Cellules mortes (Red) |
+|-----------|--------------------------:|----------------------:|
+| BEFORE    | 68                        | 5                     |
+| AFTER     | 27                        | 30                    |
+
+3. Vérification manuelle
+
+Un comptage manuel a été effectué avec l'outil Multi-point.
+
+| Condition | Green | Red |
+|-----------|------:|----:|
+| BEFORE    | 67    | 5   |
+| AFTER     | 29    | 30  |
+
+Les écarts entre les deux méthodes sont de 1 cellule pour BEFORE Green et de 2 cellules pour AFTER Green. Les résultats automatiques ont été retenus pour les calculs.
+
+4. Viabilité apparente
+
+Viabilité (%) = Green / (Green + Red) × 100
+
+- BEFORE : 93,15 %
+- AFTER : 47,37 %
+
+Une diminution de la viabilité apparente est observée après traitement.
+
+5. Limites
+
+Les images étant non calibrées, les surfaces sont exprimées en pixels² et non en µm². De légères différences entre les méthodes automatique et manuelle peuvent résulter de la segmentation.
+
+6. Note
+
+Les fichiers CSV et les captures des analyses sont disponibles dans `results/viabilite/`.
