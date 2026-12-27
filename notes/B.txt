@@ -9,7 +9,7 @@ Nous avons utilisé le logiciel Fiji (ImageJ, version 1.54p) pour analyser les i
 - Les canaux ont été séparés : le vert correspond aux cellules vivantes et le rouge aux cellules mortes.
 - Un seuil de 80 à 255 a été appliqué, suivi des opérations Fill Holes et Watershed.
 - Les objets ont été comptés avec Analyze Particles (taille minimale 500 pixels², circularité 0.00-1.00), avec les mêmes réglages pour toutes les images.
-- La taille minimale a été choisie après un essai sans limite sur l’image avant, qui donnait 148 objets verts au lieu de 68.
+- La taille minimale a été choisie après un essai sans limite sur l’image BEFORE (Green), qui donnait 148 cellules green d'après "areas_test.csv" au lieu de 68.
 - Un comptage manuel avec l’outil Multi-point a servi de contrôle.
 - En l’absence de calibration, les surfaces sont exprimées en pixels².
 
